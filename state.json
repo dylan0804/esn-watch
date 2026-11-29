@@ -165,6 +165,13 @@
       "first_seen": "2026-11-04T12:00:34.454621757Z",
       "sale_alerted": "0001-01-01T00:00:00Z"
     },
+    "pretix-esnstuttgart-jduk3-0@tickets.esn-germany.de": {
+      "title": "Museum Crawl [Porsche -\u003e Mercedes]",
+      "start": "2026-12-04T11:00:00+01:00",
+      "url": "",
+      "first_seen": "2026-11-29T15:30:55.555584344Z",
+      "sale_alerted": "0001-01-01T00:00:00Z"
+    },
     "pretix-esnstuttgart-jntwz-0@tickets.esn-germany.de": {
       "title": "Coffee Crawl",
       "start": "2026-10-16T14:00:00+02:00",
