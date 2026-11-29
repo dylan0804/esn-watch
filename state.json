@@ -157,6 +157,13 @@
       "sale_alerted": "0001-01-01T00:00:00Z",
       "gone": true
     },
+    "pretix-esnstuttgart-fmerj-0@tickets.esn-germany.de": {
+      "title": "ESN Trivia Night",
+      "start": "2026-12-08T18:00:00+01:00",
+      "url": "",
+      "first_seen": "2026-11-29T17:40:48.277832103Z",
+      "sale_alerted": "0001-01-01T00:00:00Z"
+    },
     "pretix-esnstuttgart-gk3eb-0@tickets.esn-germany.de": {
       "title": "Krimi Dinner",
       "start": "2026-10-30T17:00:00+01:00",
