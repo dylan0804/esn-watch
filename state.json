@@ -46,6 +46,13 @@
       "first_seen": "2026-11-10T12:31:02.311588025Z",
       "sale_alerted": "0001-01-01T00:00:00Z"
     },
+    "pretix-esnstuttgart-89n8g-0@tickets.esn-germany.de": {
+      "title": "Christmas Werewolf Night",
+      "start": "2026-12-10T18:00:00+01:00",
+      "url": "",
+      "first_seen": "2026-12-03T14:31:03.591567533Z",
+      "sale_alerted": "0001-01-01T00:00:00Z"
+    },
     "pretix-esnstuttgart-8b9ey-0@tickets.esn-germany.de": {
       "title": "Bar Hopping",
       "start": "2026-10-21T18:30:00+02:00",
