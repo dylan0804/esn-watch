@@ -377,6 +377,13 @@
       "first_seen": "2026-11-25T13:01:08.66588945Z",
       "sale_alerted": "0001-01-01T00:00:00Z"
     },
+    "pretix-esnstuttgart-yulz7-0@tickets.esn-germany.de": {
+      "title": "Sprungbude Visit",
+      "start": "2026-12-09T17:30:00+01:00",
+      "url": "",
+      "first_seen": "2026-12-03T14:01:09.826583726Z",
+      "sale_alerted": "0001-01-01T00:00:00Z"
+    },
     "pretix-esnstuttgart-zbvkj-0@tickets.esn-germany.de": {
       "title": "Karaoke Night at Boddschi",
       "start": "2026-10-29T20:00:00+01:00",
