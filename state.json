@@ -327,6 +327,13 @@
       "first_seen": "2026-11-05T13:20:46.007761241Z",
       "sale_alerted": "0001-01-01T00:00:00Z"
     },
+    "pretix-esnstuttgart-s7kz3-0@tickets.esn-germany.de": {
+      "title": "Christmas Market hopping with ESN Augsburg",
+      "start": "2026-12-20T09:15:00+01:00",
+      "url": "",
+      "first_seen": "2026-12-07T21:10:48.620359763Z",
+      "sale_alerted": "0001-01-01T00:00:00Z"
+    },
     "pretix-esnstuttgart-u8bgb-0@tickets.esn-germany.de": {
       "title": "Speed Friending",
       "start": "2026-12-04T17:00:00+01:00",
