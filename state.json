@@ -253,7 +253,8 @@
       "start": "2026-11-15T13:00:00+01:00",
       "url": "",
       "first_seen": "2026-11-10T09:40:50.127316891Z",
-      "sale_alerted": "0001-01-01T00:00:00Z"
+      "sale_alerted": "0001-01-01T00:00:00Z",
+      "gone": true
     },
     "pretix-esnstuttgart-ln8du-0@tickets.esn-germany.de": {
       "title": "Tote Bag Painting",
