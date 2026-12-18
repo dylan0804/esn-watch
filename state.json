@@ -158,6 +158,13 @@
       "first_seen": "2026-11-12T10:20:49.899418029Z",
       "sale_alerted": "0001-01-01T00:00:00Z"
     },
+    "pretix-esnstuttgart-egua8-0@tickets.esn-germany.de": {
+      "title": "Board Games Evening - Christmas Edition",
+      "start": "2026-12-22T17:00:00+01:00",
+      "url": "",
+      "first_seen": "2026-12-18T10:10:54.237947001Z",
+      "sale_alerted": "0001-01-01T00:00:00Z"
+    },
     "pretix-esnstuttgart-f3cn8-0@tickets.esn-germany.de": {
       "title": "Esslingen Christmas Market X IESN Tübingen",
       "start": "2026-11-26T18:00:00+01:00",
