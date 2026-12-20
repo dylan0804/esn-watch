@@ -120,7 +120,8 @@
       "start": "2026-12-21T15:45:00+01:00",
       "url": "",
       "first_seen": "2026-12-11T08:30:58.218442159Z",
-      "sale_alerted": "0001-01-01T00:00:00Z"
+      "sale_alerted": "0001-01-01T00:00:00Z",
+      "gone": true
     },
     "pretix-esnstuttgart-ajer7-0@tickets.esn-germany.de": {
       "title": "Doormat painting",
