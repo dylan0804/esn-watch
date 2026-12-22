@@ -382,7 +382,8 @@
       "start": "2026-11-21T08:40:00+01:00",
       "url": "",
       "first_seen": "2026-11-04T17:03:01.656675068Z",
-      "sale_alerted": "0001-01-01T00:00:00Z"
+      "sale_alerted": "0001-01-01T00:00:00Z",
+      "gone": true
     },
     "pretix-esnstuttgart-vdwmy-0@tickets.esn-germany.de": {
       "title": "WASEN ONE LAST TIME!!!!",
