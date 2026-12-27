@@ -175,7 +175,8 @@
       "start": "2026-11-26T18:00:00+01:00",
       "url": "",
       "first_seen": "2026-11-16T11:50:50.005822743Z",
-      "sale_alerted": "0001-01-01T00:00:00Z"
+      "sale_alerted": "0001-01-01T00:00:00Z",
+      "gone": true
     },
     "pretix-esnstuttgart-fawh8-0@tickets.esn-germany.de": {
       "title": "Straßburg Christmas Market",
